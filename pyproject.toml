@@ -1,0 +1,11 @@
+[project]
+name = "cine-match"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.13.3",
+    "streamlit>=1.56.0",
+    "supabase>=2.28.3",
+]
